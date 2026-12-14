@@ -1,0 +1,2 @@
+policy,data_sent,data_received,switches,probes_sent,probes_received,cpu_ga_mean_us,cpu_ga_p95_us,cpu_ga_max_us
+estatico (relay fixo),1480,1415,0,447,416,2030.1,2372.3,2433.4

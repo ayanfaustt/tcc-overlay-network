@@ -1,0 +1,2 @@
+policy,data_sent,data_received,switches,probes_sent,probes_received,cpu_ga_mean_us,cpu_ga_p95_us,cpu_ga_max_us
+greedy com histerese fixa,1480,1468,12,447,425,2034.5,2347.4,2396.9

@@ -1,0 +1,2 @@
+policy,data_sent,data_received,switches,probes_sent,probes_received,cpu_ga_mean_us,cpu_ga_p95_us,cpu_ga_max_us
+greedy (menor latencia),1480,1480,16,447,432,2037.0,2361.5,2408.0

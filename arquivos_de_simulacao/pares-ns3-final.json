@@ -1,0 +1,599 @@
+{
+  "core_stats": {
+    "n_nodes": 1000,
+    "n_edges": 2097,
+    "n_pairs_measured": 499500,
+    "E[h]": 8.60531931931932,
+    "Var[h]": 5.672393326463601,
+    "stddev": 2.381678678256914,
+    "max": 17,
+    "min": 1,
+    "var_over_mean": 0.6591729041046541
+  },
+  "target_hops": 11.51,
+  "pairs": [
+    {
+      "rank": 1,
+      "client_router": 25,
+      "client_as": 1,
+      "server_router": 715,
+      "server_as": 35,
+      "distance_hops": 9,
+      "n_disjoint_paths": 3,
+      "path_lengths": [
+        11,
+        12,
+        12
+      ],
+      "paths": [
+        [
+          25,
+          9,
+          2,
+          71,
+          63,
+          61,
+          748,
+          749,
+          714,
+          711,
+          706,
+          715
+        ],
+        [
+          25,
+          22,
+          27,
+          50,
+          54,
+          186,
+          185,
+          189,
+          197,
+          712,
+          703,
+          710,
+          715
+        ],
+        [
+          25,
+          26,
+          616,
+          601,
+          5,
+          3,
+          0,
+          14,
+          154,
+          704,
+          701,
+          716,
+          715
+        ]
+      ],
+      "pop_candidates": [
+        {
+          "anchor_router": 50,
+          "degree": 6,
+          "as_id": 2,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 0,
+          "overlap_pct": 0.0,
+          "sibling_overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 616,
+          "degree": 5,
+          "as_id": 30,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 3,
+          "overlap_pct": 25.0,
+          "sibling_overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 54,
+          "degree": 5,
+          "as_id": 2,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 0,
+          "overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 27,
+          "degree": 4,
+          "as_id": 1,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 0,
+          "overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 185,
+          "degree": 7,
+          "as_id": 9,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 186,
+          "degree": 5,
+          "as_id": 9,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 189,
+          "degree": 5,
+          "as_id": 9,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 3,
+          "overlap_pct": 25.0
+        },
+        {
+          "anchor_router": 197,
+          "degree": 3,
+          "as_id": 9,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 3,
+          "overlap_pct": 25.0
+        },
+        {
+          "anchor_router": 601,
+          "degree": 10,
+          "as_id": 30,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 11,
+          "shared_edges": 4,
+          "overlap_pct": 36.36363636363637
+        },
+        {
+          "anchor_router": 5,
+          "degree": 6,
+          "as_id": 0,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 4,
+          "overlap_pct": 40.0
+        },
+        {
+          "anchor_router": 3,
+          "degree": 5,
+          "as_id": 0,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 5,
+          "overlap_pct": 50.0
+        },
+        {
+          "anchor_router": 712,
+          "degree": 6,
+          "as_id": 35,
+          "route_hops": 11,
+          "direct_hops": 9,
+          "detour_hops": 2,
+          "route_edges": 11,
+          "shared_edges": 7,
+          "overlap_pct": 63.63636363636363
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "client_router": 25,
+      "client_as": 1,
+      "server_router": 486,
+      "server_as": 24,
+      "distance_hops": 9,
+      "n_disjoint_paths": 3,
+      "path_lengths": [
+        9,
+        11,
+        12
+      ],
+      "paths": [
+        [
+          25,
+          9,
+          46,
+          43,
+          49,
+          237,
+          485,
+          497,
+          480,
+          486
+        ],
+        [
+          25,
+          936,
+          924,
+          922,
+          765,
+          761,
+          52,
+          57,
+          98,
+          488,
+          481,
+          486
+        ],
+        [
+          25,
+          22,
+          27,
+          50,
+          426,
+          435,
+          438,
+          698,
+          681,
+          682,
+          482,
+          487,
+          486
+        ]
+      ],
+      "pop_candidates": [
+        {
+          "anchor_router": 681,
+          "degree": 10,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334,
+          "sibling_overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 924,
+          "degree": 5,
+          "as_id": 46,
+          "route_hops": 11,
+          "direct_hops": 9,
+          "detour_hops": 2,
+          "route_edges": 11,
+          "shared_edges": 1,
+          "overlap_pct": 9.090909090909092,
+          "sibling_overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 682,
+          "degree": 7,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 435,
+          "degree": 4,
+          "as_id": 21,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 438,
+          "degree": 3,
+          "as_id": 21,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 698,
+          "degree": 3,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 922,
+          "degree": 5,
+          "as_id": 46,
+          "route_hops": 11,
+          "direct_hops": 9,
+          "detour_hops": 2,
+          "route_edges": 11,
+          "shared_edges": 1,
+          "overlap_pct": 9.090909090909092
+        },
+        {
+          "anchor_router": 426,
+          "degree": 5,
+          "as_id": 21,
+          "route_hops": 11,
+          "direct_hops": 9,
+          "detour_hops": 2,
+          "route_edges": 10,
+          "shared_edges": 2,
+          "overlap_pct": 20.0
+        },
+        {
+          "anchor_router": 765,
+          "degree": 3,
+          "as_id": 38,
+          "route_hops": 11,
+          "direct_hops": 9,
+          "detour_hops": 2,
+          "route_edges": 10,
+          "shared_edges": 2,
+          "overlap_pct": 20.0
+        },
+        {
+          "anchor_router": 761,
+          "degree": 7,
+          "as_id": 38,
+          "route_hops": 9,
+          "direct_hops": 9,
+          "detour_hops": 0,
+          "route_edges": 9,
+          "shared_edges": 2,
+          "overlap_pct": 22.22222222222222
+        },
+        {
+          "anchor_router": 98,
+          "degree": 6,
+          "as_id": 4,
+          "route_hops": 9,
+          "direct_hops": 9,
+          "detour_hops": 0,
+          "route_edges": 9,
+          "shared_edges": 2,
+          "overlap_pct": 22.22222222222222
+        },
+        {
+          "anchor_router": 50,
+          "degree": 6,
+          "as_id": 2,
+          "route_hops": 9,
+          "direct_hops": 9,
+          "detour_hops": 0,
+          "route_edges": 9,
+          "shared_edges": 2,
+          "overlap_pct": 22.22222222222222
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "client_router": 25,
+      "client_as": 1,
+      "server_router": 496,
+      "server_as": 24,
+      "distance_hops": 9,
+      "n_disjoint_paths": 3,
+      "path_lengths": [
+        9,
+        12,
+        12
+      ],
+      "paths": [
+        [
+          25,
+          9,
+          46,
+          43,
+          49,
+          237,
+          485,
+          497,
+          480,
+          496
+        ],
+        [
+          25,
+          22,
+          27,
+          50,
+          426,
+          435,
+          438,
+          698,
+          681,
+          682,
+          482,
+          492,
+          496
+        ],
+        [
+          25,
+          936,
+          924,
+          922,
+          765,
+          761,
+          52,
+          57,
+          98,
+          488,
+          481,
+          499,
+          496
+        ]
+      ],
+      "pop_candidates": [
+        {
+          "anchor_router": 924,
+          "degree": 5,
+          "as_id": 46,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 0,
+          "overlap_pct": 0.0,
+          "sibling_overlap_pct": 16.666666666666668
+        },
+        {
+          "anchor_router": 681,
+          "degree": 10,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334,
+          "sibling_overlap_pct": 16.666666666666668
+        },
+        {
+          "anchor_router": 922,
+          "degree": 5,
+          "as_id": 46,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 0,
+          "overlap_pct": 0.0
+        },
+        {
+          "anchor_router": 682,
+          "degree": 7,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 435,
+          "degree": 4,
+          "as_id": 21,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 438,
+          "degree": 3,
+          "as_id": 21,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 698,
+          "degree": 3,
+          "as_id": 34,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 12,
+          "shared_edges": 1,
+          "overlap_pct": 8.333333333333334
+        },
+        {
+          "anchor_router": 765,
+          "degree": 3,
+          "as_id": 38,
+          "route_hops": 12,
+          "direct_hops": 9,
+          "detour_hops": 3,
+          "route_edges": 11,
+          "shared_edges": 1,
+          "overlap_pct": 9.090909090909092
+        },
+        {
+          "anchor_router": 761,
+          "degree": 7,
+          "as_id": 38,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 1,
+          "overlap_pct": 10.0
+        },
+        {
+          "anchor_router": 98,
+          "degree": 6,
+          "as_id": 4,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 1,
+          "overlap_pct": 10.0
+        },
+        {
+          "anchor_router": 52,
+          "degree": 5,
+          "as_id": 2,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 1,
+          "overlap_pct": 10.0
+        },
+        {
+          "anchor_router": 57,
+          "degree": 3,
+          "as_id": 2,
+          "route_hops": 10,
+          "direct_hops": 9,
+          "detour_hops": 1,
+          "route_edges": 10,
+          "shared_edges": 1,
+          "overlap_pct": 10.0
+        }
+      ]
+    }
+  ]
+}

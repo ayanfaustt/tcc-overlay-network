@@ -1,0 +1,2 @@
+policy,data_sent,data_received,switches,probes_sent,probes_received,cpu_ga_mean_us,cpu_ga_p95_us,cpu_ga_max_us
+AG (pesos + histerese),1480,1477,21,447,427,2034.8,2355.0,2408.0

@@ -1,0 +1,6 @@
+time_s,from_path,to_path,cost_from,cost_to
+6.000000,Direct,PoP2,70.9560,54.5045
+14.000000,PoP2,Direct,54.5045,52.0895
+14.500000,Direct,PoP2,66.0972,54.5045
+48.000000,PoP2,Direct,54.5045,54.0794
+50.500000,Direct,PoP2,70.6331,54.5045

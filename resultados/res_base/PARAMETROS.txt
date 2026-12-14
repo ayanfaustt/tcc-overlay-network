@@ -1,0 +1,20 @@
+Gerado por exec.sh em 2026-12-01T19:25:58-03:00
+host:       af-pc
+ns-3:       /home/ayanf/w/ns-3-dev  (3.47)
+alvo:       overlay-sim
+politicas:  direto estatico1 estatico2 greedy greedy-h ag
+sementes:   1..30
+cenario:    base
+troca:      15 ms
+penalPerda: 300 ms por unidade de perda
+penalJitter: 1 ms por ms de jitter
+histereseGulosa: 15 ms
+nucleo:     res_base/nucleo.brite
+
+comando de cada politica (semente S):
+  direto     ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=direto --fixedPath=1 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
+  estatico1  ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=estatico --fixedPath=1 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
+  estatico2  ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=estatico --fixedPath=2 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
+  greedy     ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=greedy --fixedPath=1 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
+  greedy-h   ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=greedy-h --fixedPath=1 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
+  ag         ./ns3 run "overlay-sim --simTime=80 --gaHistory=40 --gaSwitchPenalty=15 --gaLossPenalty=300 --gaJitterPenalty=1 --greedyHysteresisMs=15 --policy=ag --fixedPath=1 --seed=S --backgroundRateFraction=1.05 --backgroundOnMean=1.5 --backgroundOffMean=1.5 --backgroundStartS=5 --backgroundStopS=78 "
